@@ -1,0 +1,6 @@
+Student,Branch,Hostel,Grade,Attendance
+S1,CSE,A,High,Good
+S2,ECE,A,Low,Average
+S3,CSE,B,Medium,Excellent
+S4,ME,B,High,Poor
+S5,ECE,?,Medium,Good
